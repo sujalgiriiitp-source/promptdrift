@@ -97,9 +97,7 @@ def print_report(report: RegressionReport, console: Console | None = None) -> No
     console.print(f"{counts['PASS']} passed - {counts['WARN']} warnings - {counts['FAIL']} failed")
     for test in report.tests:
         failures = [
-            item
-            for item in test.evaluations
-            if not item.passed and item.severity == "fail"
+            item for item in test.evaluations if not item.passed and item.severity == "fail"
         ]
         for evaluation in failures:
             console.print()
