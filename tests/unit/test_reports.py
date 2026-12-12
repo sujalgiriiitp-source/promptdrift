@@ -1,7 +1,8 @@
 """Tests for JUnit XML report generation."""
 
-from rich.console import Console
 from xml.etree import ElementTree as ET
+
+from rich.console import Console
 
 from promptdrift.models import RegressionReport, TestRun
 from promptdrift.models.result import EvaluationResult
